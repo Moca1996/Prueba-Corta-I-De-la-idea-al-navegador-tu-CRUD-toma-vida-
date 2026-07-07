@@ -1,0 +1,11 @@
+CREATE DATABASE MascotasDB;
+
+USE MascotasDB;
+
+CREATE TABLE mascotas(
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    especie VARCHAR(50) NOT NULL,
+    edad INT NOT NULL,
+    imagen VARCHAR(500) NOT NULL
+);
